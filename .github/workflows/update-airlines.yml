@@ -1,0 +1,29 @@
+name: update-airlines
+
+# Еженедельно: проверка airlines.json и cars.json (структура, размеры, даты) + сводка дат проверки.
+# Заготовка: автоматического сбора правил нет — файл правится вручную по сайтам авиакомпаний.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate airlines.json and cars.json
+        run: python3 -I .github/scripts/validate_data.py .
+      - name: Check published copy
+        run: |
+          curl -fsSL https://nudoxa.github.io/packapp-data/airlines.json -o /tmp/published.json
+          cmp -s /tmp/published.json airlines.json && echo "Published copy is up to date" || echo "::warning::Published airlines.json differs from main"
+      - name: Report dates
+        run: |
+          python3 -I - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d = json.load(open('airlines.json', encoding='utf-8'))
+          print(f"## airlines.json (updated {d.get('updated')})\n\n| Airline | Checked | Source |\n|---|---|---|")
+          for a in d['airlines']:
+              print(f"| {a['name']} | {a.get('checked_date') or '—'} | {a.get('source_url') or '—'} |")
+          PY

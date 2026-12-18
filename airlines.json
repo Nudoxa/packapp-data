@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-12",
+  "note": "Сводка правил по открытым источникам. Правила меняются — проверяйте на сайте авиакомпании.",
+  "airlines": [
+    {"id": "lufthansa", "name": "Lufthansa", "personal_item": [40, 30, 15], "personal_note": null, "cabin": [55, 40, 23], "cabin_kg": 8, "cabin_note": null, "tariff_note": "ручная кладь — с тарифа Economy Light, не в Economy Basic", "checked_linear_cm": 158, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "eurowings", "name": "Eurowings", "personal_item": [40, 30, 25], "personal_note": null, "cabin": [55, 40, 23], "cabin_kg": 8, "cabin_note": null, "tariff_note": "ручная кладь — с тарифа Smart", "checked_linear_cm": 158, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "condor", "name": "Condor", "personal_item": [40, 30, 15], "personal_note": null, "cabin": [55, 40, 23], "cabin_kg": null, "cabin_note": "с 1.5.2026", "tariff_note": null, "checked_linear_cm": 158, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "ryanair", "name": "Ryanair", "personal_item": [40, 30, 20], "personal_note": null, "cabin": [55, 40, 20], "cabin_kg": 10, "cabin_note": null, "tariff_note": "ручная кладь — с Priority", "checked_linear_cm": null, "checked_max": [81, 119, 119], "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "wizzair", "name": "Wizz Air", "personal_item": [40, 30, 20], "personal_note": null, "cabin": [55, 40, 23], "cabin_kg": 10, "cabin_note": null, "tariff_note": "ручная кладь — с Priority", "checked_linear_cm": null, "checked_max": [149, 119, 171], "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "easyjet", "name": "easyJet", "personal_item": [45, 36, 20], "personal_note": "с колёсами и ручками, до 15 кг", "cabin": [56, 45, 25], "cabin_kg": null, "cabin_note": null, "tariff_note": null, "checked_linear_cm": null, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "klm_airfrance", "name": "KLM / Air France", "personal_item": [40, 30, 15], "personal_note": null, "cabin": [55, 35, 25], "cabin_kg": null, "cabin_note": null, "tariff_note": null, "checked_linear_cm": 158, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "turkish", "name": "Turkish Airlines", "personal_item": null, "personal_note": null, "cabin": [55, 40, 23], "cabin_kg": 8, "cabin_note": null, "tariff_note": null, "checked_linear_cm": null, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "british_airways", "name": "British Airways", "personal_item": [40, 30, 15], "personal_note": null, "cabin": [56, 45, 25], "cabin_kg": null, "cabin_note": null, "tariff_note": null, "checked_linear_cm": null, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""},
+    {"id": "iberia", "name": "Iberia", "personal_item": [40, 30, 15], "personal_note": null, "cabin": [56, 40, 25], "cabin_kg": 10, "cabin_note": null, "tariff_note": null, "checked_linear_cm": null, "checked_max": null, "checked_note": null, "checked_date": "2026-12", "source_url": ""}
+  ]
+}
